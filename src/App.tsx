@@ -75,17 +75,18 @@ export default function App() {
 
   return (
     <div id="top" className="min-h-screen bg-[#09090b] text-[#ececee]">
-      <Header />
+      <Header onOpenPalette={() => setPaletteOpen(true)} />
 
       <main>
-        {/* Centered Studio-Lit Architectural Hero + Live Nyxvion Stage */}
+        {/* Centered Studio-Lit Architectural Hero + Live Ecosystem Stage */}
         <NyxvionHero
           apps={NYXVION_APPS}
           onOpenPalette={() => setPaletteOpen(true)}
           onJumpSection={handleJumpSection}
+          onSuggestTool={handleSuggestTool}
         />
 
-        {/* Applications Catalog & Interactive Decks Preview */}
+        {/* Flagship Product Showcase & Interactive Module Anatomy */}
         <AppShowcase
           apps={NYXVION_APPS}
           counts={counts}
@@ -100,7 +101,7 @@ export default function App() {
         {/* Architectural Principles Strip */}
         <StudioSection />
 
-        {/* Roadmap Domain Ledger + Contact & Suggestion Form */}
+        {/* Roadmap Domain Ledger + Compact Contact & Suggestion Form */}
         <ContactSection
           apps={NYXVION_APPS}
           prefillSubject={contactPrefill.subject}
