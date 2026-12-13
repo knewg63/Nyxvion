@@ -1,0 +1,8 @@
+{
+  "name": "Nyxvion",
+  "description": "Nyxvion Ekosistemi — Hızlı, sade ve kurulumsuz web araçları tek çatı altında.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

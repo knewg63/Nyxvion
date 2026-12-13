@@ -1,11 +1,19 @@
-<div align="center">
+# Nyxvion Decks
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Low-latency wireless PC controller, Stream Deck, and secondary display ecosystem over Wi-Fi/LAN.
 
-  <h1>Built with AI Studio</h2>
+## Features
+- **Phase 1 (Core & Pairing):** LAN IP & free port auto-discovery, single-use QR/PIN pairing + JWT session auth, WebSocket command router, Precision Touchpad/Keyboard input, Media & Master Volume control, Hold-to-Confirm Power Management, and Live CPU/RAM/GPU telemetry.
+- **Phase 2 (Matte Obsidian PWA & Stream Deck):** Industrial-minimalist dark React PWA (`client/`), multi-touch gesture engine, virtual keyboard, and customizable Stream Deck macro grid (`server/data/deck_profiles.json`) supporting apps (`.exe`), URLs, hotkeys, text macros, sound effects, and OBS WebSocket v5 scenes.
+- **Phase 3 (Secondary Display):** Multi-monitor binary JPEG streaming over `/ws/screen` with live FPS/quality presets, landscape auto-fullscreen, and touch-to-screen coordinate mapping.
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+## Quick Start (Server)
+### Windows (PowerShell)
+```powershell
+.\scripts\start_server.ps1
+```
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
-
-</div>
+### Linux
+```bash
+./scripts/start_server.sh
+```
